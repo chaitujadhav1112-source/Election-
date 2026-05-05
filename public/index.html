@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElectoSmart — Election Process Assistant</title>
+  <meta name="description" content="Learn about the election process, test your knowledge with quizzes, and get answers from our smart chatbot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⚡</span><span>ElectoSmart</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="learn.html" class="nav-link">Learn Process</a></li>
+        <li><a href="chatbot.html" class="nav-link">Ask Questions</a></li>
+        <li><a href="timeline.html" class="nav-link">Timeline</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">🇮🇳 Your Guide to Democracy</div>
+      <h1 class="hero-title">Understand the<br /><span class="gradient-text">Election Process</span></h1>
+      <p class="hero-subtitle">Learn how elections work, explore the voting process step by step, test your knowledge with quizzes, and get instant answers from our smart assistant.</p>
+      <div class="hero-buttons">
+        <a href="learn.html" class="btn btn-primary"><i data-lucide="book-open"></i> Start Learning</a>
+        <a href="chatbot.html" class="btn btn-outline"><i data-lucide="message-circle"></i> Ask a Question</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-number">6</span><span class="stat-label">Key Steps</span></div>
+        <div class="stat"><span class="stat-number">10</span><span class="stat-label">Quiz Questions</span></div>
+        <div class="stat"><span class="stat-number">13+</span><span class="stat-label">Topics Covered</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK LINKS GRID -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-badge">🚀 Explore</span>
+        <h2 class="section-title">What Would You Like to Do?</h2>
+        <p class="section-subtitle">Choose a section to get started with your learning journey.</p>
+      </div>
+      <div class="features-grid">
+        <a href="learn.html" class="feature-card animate-on-scroll">
+          <div class="feature-icon">📚</div>
+          <h3>Learn Process</h3>
+          <p>Understand the 6-step election process from registration to results.</p>
+          <span class="feature-link">Start Learning →</span>
+        </a>
+        <a href="chatbot.html" class="feature-card animate-on-scroll">
+          <div class="feature-icon">🤖</div>
+          <h3>Ask Questions</h3>
+          <p>Get instant answers about voting, eligibility, documents and more.</p>
+          <span class="feature-link">Ask Now →</span>
+        </a>
+        <a href="timeline.html" class="feature-card animate-on-scroll">
+          <div class="feature-icon">📅</div>
+          <h3>Election Timeline</h3>
+          <p>View the complete schedule of a typical general election.</p>
+          <span class="feature-link">View Timeline →</span>
+        </a>
+        <a href="quiz.html" class="feature-card animate-on-scroll">
+          <div class="feature-icon">🧠</div>
+          <h3>Knowledge Quiz</h3>
+          <p>Test your understanding with 10 multiple-choice questions.</p>
+          <span class="feature-link">Take Quiz →</span>
+        </a>
+        <a href="faq.html" class="feature-card animate-on-scroll">
+          <div class="feature-icon">❓</div>
+          <h3>FAQ</h3>
+          <p>Quick answers to the most common questions about elections.</p>
+          <span class="feature-link">Read FAQs →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-icon">⚡</span>
+          <span class="footer-name">ElectoSmart</span>
+          <p class="footer-desc">An interactive educational platform to help citizens understand the democratic election process.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="learn.html">Learn Process</a>
+          <a href="chatbot.html">Ask Questions</a>
+          <a href="timeline.html">Timeline</a>
+          <a href="quiz.html">Quiz</a>
+        </div>
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <a href="https://eci.gov.in" target="_blank" rel="noopener">Election Commission</a>
+          <a href="https://voters.eci.gov.in" target="_blank" rel="noopener">NVSP Portal</a>
+          <a href="faq.html">FAQs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Made with ❤️ for Democracy | ElectoSmart © 2024 | Educational Purpose Only</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

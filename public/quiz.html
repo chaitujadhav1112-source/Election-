@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz — ElectoSmart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⚡</span><span>ElectoSmart</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="learn.html" class="nav-link">Learn Process</a></li>
+        <li><a href="chatbot.html" class="nav-link">Ask Questions</a></li>
+        <li><a href="timeline.html" class="nav-link">Timeline</a></li>
+        <li><a href="quiz.html" class="nav-link active">Quiz</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="section page-section" id="quiz">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-badge">🧠 Test</span>
+        <h2 class="section-title">Knowledge Quiz</h2>
+        <p class="section-subtitle">Think you know about elections? Take this 10-question quiz and find out!</p>
+      </div>
+
+      <div class="quiz-container animate-on-scroll" id="quizContainer">
+        <div class="quiz-start" id="quizStart">
+          <div class="quiz-start-icon">🧠</div>
+          <h3>Ready to Test Your Knowledge?</h3>
+          <p>Answer 10 multiple-choice questions about the Indian election process. Let's see how much you know!</p>
+          <button class="btn btn-primary" id="quizStartBtn"><i data-lucide="play"></i> Start Quiz</button>
+        </div>
+        <div class="quiz-active" id="quizActive" style="display: none;">
+          <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+          <div class="quiz-info"><span id="quizQuestionNum">Question 1 of 10</span><span id="quizScore">Score: 0</span></div>
+          <div class="quiz-question" id="quizQuestion"></div>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-explanation" id="quizExplanation" style="display: none;"></div>
+          <button class="btn btn-primary quiz-next-btn" id="quizNextBtn" style="display: none;">Next Question <i data-lucide="arrow-right"></i></button>
+        </div>
+        <div class="quiz-results" id="quizResults" style="display: none;">
+          <div class="results-icon" id="resultsIcon"></div>
+          <h3 class="results-title" id="resultsTitle"></h3>
+          <div class="results-score" id="resultsScore"></div>
+          <p class="results-message" id="resultsMessage"></p>
+          <button class="btn btn-primary" id="quizRetryBtn"><i data-lucide="rotate-ccw"></i> Try Again</button>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <a href="timeline.html" class="btn btn-outline"><i data-lucide="arrow-left"></i> Timeline</a>
+        <a href="faq.html" class="btn btn-primary">FAQ <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>Made with ❤️ for Democracy | ElectoSmart © 2024 | Educational Purpose Only</p></div></div></footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

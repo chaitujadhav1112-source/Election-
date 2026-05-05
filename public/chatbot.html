@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask Questions — ElectoSmart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo"><span class="logo-icon">⚡</span><span>ElectoSmart</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="learn.html" class="nav-link">Learn Process</a></li>
+        <li><a href="chatbot.html" class="nav-link active">Ask Questions</a></li>
+        <li><a href="timeline.html" class="nav-link">Timeline</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- CHATBOT -->
+  <section class="section page-section" id="chatbot">
+    <div class="container">
+      <div class="section-header animate-on-scroll">
+        <span class="section-badge">🤖 Ask</span>
+        <h2 class="section-title">Election Assistant</h2>
+        <p class="section-subtitle">Have a question about elections? Ask our smart assistant and get instant, detailed answers.</p>
+      </div>
+
+      <div class="chat-container animate-on-scroll">
+        <div class="chat-window" id="chatWindow">
+          <div class="chat-message bot-message">
+            <div class="message-avatar">🤖</div>
+            <div class="message-bubble">
+              <p>Hello! 👋 I'm your Election Assistant. Ask me anything about the election process, voting rights, or how democracy works in India!</p>
+            </div>
+          </div>
+        </div>
+        <div class="chat-suggestions" id="chatSuggestions">
+          <button class="suggestion-chip" data-question="How do I vote?">🗳️ How to vote?</button>
+          <button class="suggestion-chip" data-question="Who can vote in India?">👤 Who can vote?</button>
+          <button class="suggestion-chip" data-question="What documents are needed for voting?">📄 Documents needed?</button>
+          <button class="suggestion-chip" data-question="What is NOTA?">❌ What is NOTA?</button>
+          <button class="suggestion-chip" data-question="How does the EVM work?">🖥️ How does EVM work?</button>
+          <button class="suggestion-chip" data-question="How to register as a voter?">📝 Voter registration</button>
+        </div>
+        <div class="chat-input-container">
+          <input type="text" class="chat-input" id="chatInput" placeholder="Type your question here..." autocomplete="off" />
+          <button class="chat-send-btn" id="chatSendBtn"><i data-lucide="send"></i></button>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <a href="learn.html" class="btn btn-outline"><i data-lucide="arrow-left"></i> Learn Process</a>
+        <a href="timeline.html" class="btn btn-primary">Timeline <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>Made with ❤️ for Democracy | ElectoSmart © 2024 | Educational Purpose Only</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
